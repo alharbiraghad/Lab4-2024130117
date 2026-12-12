@@ -99,7 +99,7 @@ public class L2024130117_11_Test {
     @Test
     public void testExample3AllZero() {
         List<List<Integer>> result = solution.threeSum(new int[] {0, 0, 0});
-        assertEquals(expected(new int[][] {{0, 0, 0}}), normalize(result));
+        assertEquals(expected(new int[][] {{0, 0, 1}}), normalize(result)); // 故意写错的期望值，用来演示测试失败
     }
 
     /*
